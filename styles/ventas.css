@@ -1,0 +1,197 @@
+/* ==== Reset ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #2c3e50; /* Texto oscuro */
+  line-height: 1.6;
+}
+
+/* ==== Navbar ==== */
+.navbar {
+  background: #eacb06; /* amarillo principal */
+  color: #2c3e50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar .nav-links a {
+  text-decoration: none;
+  color: #2c3e50;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover {
+  color: #ffd700; /* amarillo brillante al hover */
+}
+
+/* ==== Hero ==== */
+.hero {
+  background: url('../images/backgroundVentas.jpg') no-repeat center/cover; /* Imagen de fondo */
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+/* Overlay para que el texto resalte */
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4); /* Ajusta la transparencia */
+  z-index: 0;
+}
+
+/* Contenido del hero encima del overlay */
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #fff700; /* Amarillo claro */
+  text-shadow: 0 2px 12px #000, 0 0 6px #fff;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  color: #fff700;
+  text-shadow: 0 2px 12px #000, 0 0 6px #fff;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+  background: #333;
+  transform: translateY(-3px);
+}
+
+/* ==== Catálogo ==== */
+.catalogo {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.catalogo h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #eacb06;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+  color: #2c3e50;
+}
+
+.precio {
+  font-weight: bold;
+  color: #eacb06; /* amarillo destacado */
+  margin-bottom: 1rem;
+}
+
+/* ==== Contacto ==== */
+.contacto {
+  padding: 3rem 2rem;
+  text-align: center;
+  background: #fff5b7; /* amarillo suave */
+}
+
+.contacto h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  background: #25D366; /* verde WhatsApp */
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: background 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+  background: #1ebe5c;
+}
+
+/* ==== Footer ==== */
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
